@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vanguard Talent — Executive Search &amp; Modern HR Agency</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">V</span>
+        <span class="brand-text">Vanguard<span class="brand-accent">Talent</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#jobs">Open Roles</a>
+        <a href="#talent">Featured Talent</a>
+        <a href="#process">Process</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-ghost" data-open-modal="candidate">Submit Resume</button>
+        <button class="btn btn-primary" data-open-modal="employer">Hire Talent</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">Strategic Talent &amp; People Operations</div>
+          <h1>Build teams that define your <span class="gradient-text">next chapter</span>.</h1>
+          <p class="hero-subtitle">
+            Vanguard Talent connects high-growth companies with vetted engineering, product, and executive leaders—combining precision search with embedded HR advisory.
+          </p>
+          <div class="hero-cta">
+            <button class="btn btn-primary btn-lg" data-open-modal="employer">Request Talent</button>
+            <a href="#jobs" class="btn btn-outline btn-lg">Browse Open Roles</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>18 days</strong>
+              <span>Avg. time to shortlist</span>
+            </div>
+            <div class="metric">
+              <strong>94%</strong>
+              <span>12-month retention</span>
+            </div>
+            <div class="metric">
+              <strong>1,200+</strong>
+              <span>Placements worldwide</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="card-header">
+            <span class="status-dot"></span>
+            <span>Live Placement Pipeline</span>
+          </div>
+          <div class="pipeline-list">
+            <div class="pipeline-item">
+              <div>
+                <strong>VP of Engineering</strong>
+                <span>Series B FinTech · Remote (US/EU)</span>
+              </div>
+              <span class="pill pill-green">Offer Accepted</span>
+            </div>
+            <div class="pipeline-item">
+              <div>
+                <strong>Staff Product Designer</strong>
+                <span>AI Infrastructure · San Francisco</span>
+              </div>
+              <span class="pill pill-blue">Final Loop</span>
+            </div>
+            <div class="pipeline-item">
+              <div>
+                <strong>Head of People Ops</strong>
+                <span>Climate Tech · London / Hybrid</span>
+              </div>
+              <span class="pill pill-amber">Shortlisting</span>
+            </div>
+            <div class="pipeline-item">
+              <div>
+                <strong>Principal Distributed Systems Eng</strong>
+                <span>Cloud Security · Remote</span>
+              </div>
+              <span class="pill pill-green">Placed in 14d</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">What We Do</span>
+          <h2>End-to-end talent &amp; HR solutions</h2>
+          <p>Tailored recruiting and people-ops partnerships designed for speed, quality, and long-term cultural fit.</p>
+        </div>
+        <div class="grid-4">
+          <article class="service-card">
+            <div class="icon-box">01</div>
+            <h3>Executive Search</h3>
+            <p>Discreet, retained search for C-suite, VP, and Board-level leaders who scale organizations.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon-box">02</div>
+            <h3>Tech &amp; Product Hiring</h3>
+            <p>Specialized sourcing for Staff+ engineers, AI/ML researchers, and product leaders.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon-box">03</div>
+            <h3>Embedded RPO</h3>
+            <p>Dedicated recruiters who integrate directly into your Slack, ATS, and hiring workflows.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon-box">04</div>
+            <h3>HR Advisory</h3>
+            <p>Compensation benchmarking, leveling frameworks, and compliant global onboarding.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Roles / Job Board -->
+    <section id="jobs" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Opportunities</span>
+          <h2>Curated Open Roles</h2>
+          <p>Explore active searches we are leading for our partner companies.</p>
+        </div>
+
+        <div class="job-controls">
+          <div class="search-wrap">
+            <input type="search" id="jobSearch" placeholder="Search by role, skill, or company..." aria-label="Search open roles" />
+          </div>
+          <div class="filter-pills" role="group" aria-label="Filter by department">
+            <button class="filter-btn active" data-dept="All">All</button>
+            <button class="filter-btn" data-dept="Engineering">Engineering</button>
+            <button class="filter-btn" data-dept="Product">Product</button>
+            <button class="filter-btn" data-dept="Design">Design</button>
+            <button class="filter-btn" data-dept="Executive">Executive</button>
+            <button class="filter-btn" data-dept="Operations">Operations</button>
+          </div>
+        </div>
+
+        <div id="jobList" class="job-list"></div>
+      </div>
+    </section>
+
+    <!-- Featured Talent -->
+    <section id="talent" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Vetted Network</span>
+          <h2>Ready-to-Interview Talent</h2>
+          <p>A snapshot of pre-vetted leaders currently open to their next challenge.</p>
+        </div>
+        <div class="grid-3">
+          <article class="talent-card">
+            <div class="talent-top">
+              <div class="avatar">AK</div>
+              <div>
+                <h3>Senior Staff AI Engineer</h3>
+                <span class="muted">Ex-Stripe, Anthropic · Remote</span>
+              </div>
+            </div>
+            <p>Led LLM inference optimization and multi-agent orchestration serving 40M+ daily requests.</p>
+            <div class="tags">
+              <span>Python</span><span>PyTorch</span><span>Distributed Systems</span>
+            </div>
+            <button class="btn btn-outline btn-sm" data-open-modal="employer" data-role="Senior Staff AI Engineer (AK)">Request Intro</button>
+          </article>
+
+          <article class="talent-card">
+            <div class="talent-top">
+              <div class="avatar">MR</div>
+              <div>
+                <h3>VP of People &amp; Culture</h3>
+                <span class="muted">Scaled 80 → 450 FTEs · New York</span>
+              </div>
+            </div>
+            <p>Built global talent acquisition, DEI programs, and total rewards architecture through Series C.</p>
+            <div class="tags">
+              <span>Org Design</span><span>Comp &amp; Benefits</span><span>Global HR</span>
+            </div>
+            <button class="btn btn-outline btn-sm" data-open-modal="employer" data-role="VP of People & Culture (MR)">Request Intro</button>
+          </article>
+
+          <article class="talent-card">
+            <div class="talent-top">
+              <div class="avatar">SL</div>
+              <div>
+                <h3>Principal Product Designer</h3>
+                <span class="muted">B2B SaaS &amp; DevTools · London</span>
+              </div>
+            </div>
+            <p>0-to-1 design systems and complex workflow UX for developer platforms and enterprise analytics.</p>
+            <div class="tags">
+              <span>Design Systems</span><span>Figma</span><span>User Research</span>
+            </div>
+            <button class="btn btn-outline btn-sm" data-open-modal="employer" data-role="Principal Product Designer (SL)">Request Intro</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">How It Works</span>
+          <h2>Precision recruiting in 3 steps</h2>
+        </div>
+        <div class="grid-3">
+          <div class="step-card">
+            <span class="step-num">Step 01</span>
+            <h3>Calibration &amp; Intake</h3>
+            <p>We align on role scorecard, technical bar, compensation bands, and team dynamics within 48 hours.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 02</span>
+            <h3>Targeted Sourcing &amp; Vetting</h3>
+            <p>Our domain specialists tap passive networks and conduct structured technical &amp; behavioral screens.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 03</span>
+            <h3>Shortlist &amp; Offer Close</h3>
+            <p>Receive 4–6 calibrated finalists in 18 days, plus full offer negotiation and onboarding support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">V</span>
+          <span class="brand-text">Vanguard<span class="brand-accent">Talent</span></span>
+        </div>
+        <p class="muted">Modern executive search &amp; embedded HR advisory.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#jobs">Open Roles</a>
+        <a href="#talent">Talent</a>
+        <button class="link-btn" data-open-modal="employer">Contact</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Employer Modal -->
+  <div id="employerModal" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="employerModalTitle">
+      <div class="modal-header">
+        <h3 id="employerModalTitle">Request Talent / Book Consultation</h3>
+        <button class="close-btn" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <form id="employerForm" class="modal-form">
+        <label>
+          Full Name
+          <input type="text" name="name" required placeholder="Alex Morgan" />
+        </label>
+        <label>
+          Work Email
+          <input type="email" name="email" required placeholder="alex@company.com" />
+        </label>
+        <label>
+          Company Name
+          <input type="text" name="company" required placeholder="Acme Corp" />
+        </label>
+        <label>
+          Role / Hiring Need
+          <input type="text" id="employerRoleInput" name="role" required placeholder="e.g., Staff Backend Engineer" />
+        </label>
+        <label>
+          Notes (Timeline, Location, Comp)
+          <textarea name="notes" rows="3" placeholder="Remote US/EU, targeting start next month..."></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary btn-full">Submit Request</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Candidate Modal -->
+  <div id="candidateModal" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="candidateModalTitle">
+      <div class="modal-header">
+        <h3 id="candidateModalTitle">Apply / Join Talent Network</h3>
+        <button class="close-btn" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <form id="candidateForm" class="modal-form">
+        <label>
+          Full Name
+          <input type="text" name="name" required placeholder="Jordan Lee" />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required placeholder="jordan@example.com" />
+        </label>
+        <label>
+          Target Role
+          <input type="text" id="candidateRoleInput" name="role" required placeholder="e.g., Product Manager" />
+        </label>
+        <label>
+          LinkedIn or Portfolio URL
+          <input type="url" name="linkedin" required placeholder="https://linkedin.com/in/..." />
+        </label>
+        <button type="submit" class="btn btn-primary btn-full">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
